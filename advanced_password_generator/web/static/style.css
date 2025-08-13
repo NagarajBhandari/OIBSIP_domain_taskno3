@@ -1,0 +1,96 @@
+/* General Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Main Container */
+.container {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    width: 400px;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #00d4ff;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Inputs & Checkboxes */
+input[type="number"], input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* Buttons */
+button {
+    background: #00d4ff;
+    color: black;
+    border: none;
+    padding: 10px 18px;
+    margin-top: 20px;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #009fbf;
+}
+
+/* Password Display */
+.password-box {
+    background: rgba(0, 212, 255, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 16px;
+    margin-top: 15px;
+    word-break: break-all;
+}
+
+/* Strength Bar */
+.strength {
+    height: 8px;
+    border-radius: 4px;
+    background: red;
+    margin-top: 8px;
+    transition: background 0.3s ease;
+}
+
+.strength.medium {
+    background: orange;
+}
+
+.strength.strong {
+    background: limegreen;
+}

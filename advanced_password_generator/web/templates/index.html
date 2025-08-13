@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Password Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>🔐 Advanced Password Generator</h1>
+    <form method="POST">
+        <label>Password Length:</label>
+        <input type="number" name="length" min="4" max="50" value="12">
+
+        <label><input type="checkbox" name="lowercase" checked> Lowercase</label>
+        <label><input type="checkbox" name="uppercase" checked> Uppercase</label>
+        <label><input type="checkbox" name="digits" checked> Digits</label>
+        <label><input type="checkbox" name="symbols" checked> Symbols</label>
+
+        <button type="submit">Generate</button>
+    </form>
+
+    {% if password %}
+        <div class="result">
+            <p><strong>Password:</strong> {{ password }}</p>
+            <p><strong>Strength:</strong> {{ strength }}</p>
+        </div>
+    {% endif %}
+</div>
+</body>
+</html>
